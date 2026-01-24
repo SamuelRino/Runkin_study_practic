@@ -77,7 +77,6 @@ namespace Runkin_study_practic
         {
             int indexColumn = e.Column.DisplayIndex;
             int indexRow = e.Row.GetIndex();
-            int oldValue = matr[indexRow, indexColumn];
             try
             {
                 matr[indexRow, indexColumn] = Convert.ToInt32(((TextBox)e.EditingElement).Text);

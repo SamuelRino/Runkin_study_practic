@@ -80,8 +80,6 @@ namespace Runkin_study_practic
         private void dgInput_CellEditEnding(object sender, DataGridCellEditEndingEventArgs e)
         {
             int indexColumn = e.Column.DisplayIndex;
-            int indexRow = e.Row.GetIndex();
-            int oldValue = masInput[indexColumn];
             try
             {
                 masInput[indexColumn] = Convert.ToInt32(((TextBox)e.EditingElement).Text);               
